@@ -1,0 +1,166 @@
+================================================================================
+D&D 5E HOMEBREW: DIVINE & MYTHIC ABILITIES COMPENDIUM
+================================================================================
+
+This reference sheet outlines mechanics, action costs, saving throws, and 
+thematic rules for high-tier divine, cosmic, and mythic entity features.
+
+--------------------------------------------------------------------------------
+1. DIVINE PROTECTION (ARMOR BUFF)
+--------------------------------------------------------------------------------
+Type: Passive Trait / Buff
+Effect: The entity is shrouded in an aura of sacred, impenetrable radiance. 
+- Grants a +5 divine bonus to Armor Class (AC).
+- Grants immunity to non-magical bludgeoning, piercing, and slashing damage, 
+  as well as resistance to radiant and necrotic damage.
+- Attackers within 5 feet who hit the entity with a melee attack take 2d10 
+  radiant damage.
+
+--------------------------------------------------------------------------------
+2. DIVINE STRIKE
+--------------------------------------------------------------------------------
+Type: Weapon Attack Augmentation (1/Turn)
+Effect: Once on each of its turns when the entity hits a creature with a 
+weapon attack, it channels raw celestial energy into the blow.
+- Deals an extra 4d8 radiant (or necrotic, matching alignment) damage.
+- If the target is a fiend or undead, the extra damage increases to 6d8.
+
+--------------------------------------------------------------------------------
+3. REALITY ERASURE
+--------------------------------------------------------------------------------
+Type: Action (Recharge 6)
+Range: 120 feet (Single Target)
+Effect: The entity targets one creature or object within range and attempts to 
+unwrite its existence from the timeline.
+- The target must make a DC 24 Charisma saving throw.
+- On a failed save, the target takes 12d10 force damage. If this damage reduces 
+  the target to 0 hit points, the target is erased from reality—its body, 
+  soul, and non-artifact possessions vanish, and it can only be restored by a 
+  Wish spell cast by a deity or an equivalent cosmic intervention.
+- On a successful save, the target takes half damage and is not erased.
+
+--------------------------------------------------------------------------------
+4. GODLY WRATH
+--------------------------------------------------------------------------------
+Type: Action (Recharge 5-6)
+Area of Effect: 60-foot radius centered on the entity
+Effect: The entity unleashes a cataclysmic burst of divine fury.
+- Each creature of the entity's choice within 60 feet must make a DC 23 
+  Constitution saving throw.
+- On a failed save, a creature takes 8d8 radiant damage and 8d8 thunder damage, 
+  is pushed 30 feet away, and is knocked prone.
+- On a successful save, the creature takes half damage and is neither pushed 
+  nor knocked prone.
+
+--------------------------------------------------------------------------------
+5. VOID LANCE
+--------------------------------------------------------------------------------
+Type: Ranged Spell Attack / Action
+Range: 300 feet (120-foot line, 5 feet wide)
+Effect: The entity hurls a spear of crystallized nothingness that tears through 
+matter and magic alike.
+- Each creature in the line must make a DC 23 Dexterity saving throw, taking 
+  10d10 necrotic + 10d10 force damage on a failed save, or half as much on a 
+  successful one.
+- Any spell of 6th level or lower affecting a creature or area in the line is 
+  immediately dispelled.
+
+--------------------------------------------------------------------------------
+6. CELESTIAL JUDGEMENT
+--------------------------------------------------------------------------------
+Type: Action (1/Day)
+Range: 150 feet
+Effect: A towering pillar of astral fire descends upon a target to weigh its 
+soul against cosmic law.
+- The target must make a DC 24 Wisdom saving throw.
+- On a failed save, the target takes 15d10 radiant damage and is stunned and 
+  blinded until the end of its next turn. Creatures of opposing alignment 
+  have disadvantage on this saving throw.
+- On a successful save, the target takes half damage and suffers no conditions.
+
+--------------------------------------------------------------------------------
+7. DIVINE EXISTENCE
+--------------------------------------------------------------------------------
+Type: Passive Trait
+Effect: The entity exists simultaneously across multiple planes of reality, 
+rendering it transcendent above mortal limitations.
+- Immunity to the charmed, exhaustion, frightened, paralyzed, petrified, and 
+  poisoned conditions.
+- Does not require air, food, drink, or sleep.
+- Immune to any spell or effect that would alter its form or banish it 
+  against its will.
+- True Seeing out to 120 feet.
+
+--------------------------------------------------------------------------------
+8. REALITY MANIPULATION
+--------------------------------------------------------------------------------
+Type: Bonus Action or Reaction (3/Day)
+Range: 120 feet
+Effect: The entity bends local physical and magical laws to suit its whims. 
+When activated, choose one of the following effects:
+- Spatial Twist: Teleport up to 120 feet to an unoccupied space, or swap 
+  positions with a willing or unwilling creature (DC 23 Charisma save to resist).
+- Probability Shift: Force one creature within range to reroll an attack roll, 
+  ability check, or saving throw, using the new result.
+- Matter Transmutation: Reshape up to a 30-foot cube of non-magical terrain 
+  (e.g., turning stone into lava, air into solid crystal, or water into mist).
+
+--------------------------------------------------------------------------------
+9. OMNIPOTENT WILL
+--------------------------------------------------------------------------------
+Type: Passive Trait / Legendary Resistance Enhancement
+Effect: The entity's resolve overrides lesser magic and mortal defiance.
+- Legendary Resistance (5/Day): If the entity fails a saving throw, it can 
+  choose to succeed instead.
+- Magic Resistance: Advantage on saving throws against spells and other 
+  magical effects.
+- Unstoppable Action: The entity cannot have its speed reduced, and its 
+  attacks ignore damage resistances.
+
+--------------------------------------------------------------------------------
+10. DOMAIN OF CHAOS
+--------------------------------------------------------------------------------
+Type: Lair Action / Aura (120-foot radius)
+Effect: The surrounding environment fractures into swirling, unpredictable 
+manifestations of raw elemental and planar chaos.
+- At initiative count 20 (losing initiative ties), roll a d4 to trigger an 
+  environmental shift within the domain:
+  1. Gravity Inversion: Gravity reverses in a 40-foot radius until the next 
+     initiative count 20.
+  2. Wild Magic Surge: Every spell cast within the domain triggers a Wild 
+     Magic Surge roll.
+  3. Planar Rift: 1d4 hostile extraplanar aberrations or elementals spawn in 
+     unoccupied spaces.
+  4. Entropy Wave: All creatures of the entity's choice take 4d10 psychic 
+     damage as reality warps around their minds.
+
+--------------------------------------------------------------------------------
+11. LEGENDARY ACTIONS
+--------------------------------------------------------------------------------
+Rule: The entity can take 3 legendary actions, choosing from the options below. 
+Only one legendary action option can be used at a time and only at the end of 
+another creature's turn. The entity regains spent legendary actions at the 
+start of its turn.
+- Divine Strike (Costs 1 Action): The entity makes one melee weapon attack 
+  imbued with Divine Strike.
+- Reality Step (Costs 1 Action): The entity teleports up to 60 feet to an 
+  unoccupied space it can see.
+- Void Lance (Costs 2 Actions): The entity unleashes its Void Lance ability.
+- Reality Manipulation (Costs 3 Actions): The entity uses Reality Manipulation.
+
+--------------------------------------------------------------------------------
+12. MYTHIC POWER (MYTHIC TRAIT & ACTIONS)
+--------------------------------------------------------------------------------
+Trait - Divine Awakening (Recharges after a Short or Long Rest):
+If the entity is reduced to 0 hit points, it does not die or fall unconscious. 
+Instead, its mortal shell shatters, revealing its true cosmic form. It 
+immediately regains 350 hit points, recharges all expended abilities, and gains 
+access to Mythic Actions for 1 hour.
+
+Mythic Actions (Available while Divine Awakening is active):
+- Cosmic Annihilation (Costs 2 Actions): The entity targets up to three 
+  creatures within 120 feet. Each target must succeed on a DC 24 Dexterity 
+  saving throw or take 8d10 force + 8d10 radiant damage.
+- Rewrite Fate (Costs 3 Actions): The entity restores 50 hit points to itself 
+  and ends all negative conditions and spell effects currently affecting it.
+================================================================================

@@ -1,5 +1,5 @@
 ================================================================================
-D&D 5E HOMEBREW: DIVINE & MYTHIC ABILITIES COMPENDIUM
+The Spirit Of Larius: DIVINE & MYTHIC ABILITIES COMPENDIUM
 ================================================================================
 
 This reference sheet outlines mechanics, action costs, saving throws, and 
@@ -163,4 +163,51 @@ Mythic Actions (Available while Divine Awakening is active):
   saving throw or take 8d10 force + 8d10 radiant damage.
 - Rewrite Fate (Costs 3 Actions): The entity restores 50 hit points to itself 
   and ends all negative conditions and spell effects currently affecting it.
+
 ================================================================================
+STATBLOCK
+================================================================================
+
+--------------------------------------------------------------------------------
+Character:
+--------------------------------------------------------------------------------
+Race: Deity
+Class: Deity (LVL: 300)
+Background: Primordial
+Alignment: Chaotic, Evil
+Experience Points: 0
+Player Name: Dominik
+Armor Class: 30 (W/Divine Protection)
+Initiative: +10
+Speed: Walk; 60 | Fly; 120
+Hit Points: 1000
+Hit Dice: 50x d20
+
+--------------------------------------------------------------------------------
+Stats:
+--------------------------------------------------------------------------------
+Strength: 30 (+10)
+Dexterity: 30 (+10)
+Constitution: 30 (+10)
+Intelligence: 30 (+10)
+Wisdom: 30 (+10)
+Charisma: 30 (+10)
+Passive Wisdom (Perception): +20
+Saving Throws: (20's down the chart)
+
+================================================================================
+LORE:
+================================================================================
+
+--------------------------------------------------------------------------------
+Traits:
+--------------------------------------------------------------------------------
+Personality Traits: "I am the hand, if you obey me, I treat you well, if not, you shall suffer by my hand."
+Ideals: "Power... absolute power."
+Bonds: "The world is mine to reshape."
+Flaws: "I cannot be satisfied"
+
+--------------------------------------------------------------------------------
+Background:
+--------------------------------------------------------------------------------
+(ADD LATER)

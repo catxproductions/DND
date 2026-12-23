@@ -2,7 +2,7 @@
 
 This reference sheet outlines mechanics, action costs, saving throws, and thematic rules for high-tier divine, cosmic, and mythic entity features.
 
-also, to pray to spirit of larius you must roll a d20 and get a 19 or higher, and if you succeed you must roll a d12 and use the spell that is numbered same as your roll and if you get Divine Existence you must re-roll.
+also, to pray to spirit of larius you must roll a d20 and get a 19 or higher, and if you succeed you must roll a d12 and use the spell that is numbered same as your roll and if you get Omnipotent Will or Divine Existence you must re-roll.
 
 ## 1. Divine Protection (Armor Buff)
 
